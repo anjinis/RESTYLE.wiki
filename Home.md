@@ -16,6 +16,5 @@ No geographic limitation. Restyle does not restrict delivery only to specific ci
 Customized service offerings. From our customer surveys and interviews we found that some people are willing to earn less if Restyle can take care of shipping and dry-cleaning. To cater to such customers our premium service takes care of shipping and cleaning for busy professionals who are looking to monetize their closets without investing time needed to list items online. 
 Restyle will provide two types of service: standard and premium. For standard service, we plan to charge 5% of list price as facilitating fee for simply connecting lenders and renters on our platform. For premium service, we manage the inventory, ship and clean, and split the rental income 50/50 with lenders after deducting expenses for shipping and cleaning. Our biggest costs are app/website development and user acquisition. Restyle expects to recruit 50 fashion influencers as lenders at launch. Leveraging on their existing follower base, we expect to expand quickly our user base to 200,000 one year after launch.
 
-
-
+![](https://64000271-402813622693698749.preview.editmysite.com/uploads/6/4/0/0/64000271/screen-shot-2016-09-04-at-12-04-25-pm_orig.png)
 
